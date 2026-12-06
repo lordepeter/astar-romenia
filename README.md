@@ -1,12 +1,10 @@
-# astar-romenia
-
 # Busca A* — Mapa da Romênia
 
 Projeto acadêmico desenvolvido na disciplina de Engenharia de Software, com o objetivo de estudar e implementar o algoritmo de busca A* utilizando Python.
 
 O projeto é baseado no problema de navegação entre cidades da Romênia apresentado no capítulo 3 do livro Inteligência Artificial, de Russell e Norvig.
 
-**Aluno:** [Seu nome]
+**Aluno:** Pedro Vieira Lima
 
 ## Objetivo
 
